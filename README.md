@@ -82,3 +82,24 @@ src/
    ```bash
    npm run build
    ```
+
+---
+
+## 📖 Acknowledgements
+
+- [Google AI Studio](https://aistudio.google.com/apps) – AI-powered development platform used during project development.
+- The open-source developer community for the tools and libraries used in this project.
+
+---
+
+## 👩‍💻 Author
+
+**Oishee Biswas**
+
+GitHub: [@selenophile-67](https://github.com/selenophile-67)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**Made with ❤️ and a passion for building cinematic web experiences.**
